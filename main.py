@@ -1,5 +1,6 @@
 """Write one exhausted AI agent's commit message to the entry directory.
 The line turns an imagined function into the agent's late-night repair job.
+The program honors MAKEFUN_OUTPUT_DIR and defaults to /output.
 """
 
 import os
